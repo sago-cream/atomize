@@ -1,0 +1,1 @@
+Break numbers down into prime factors. Pick the right factors, build a streak and try to beat your best score.
